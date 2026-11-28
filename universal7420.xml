@@ -8,7 +8,8 @@
 
     <!-- Device Trees -->
     <project path="device/samsung/universal7420-common" name="Exynos7420/android_device_samsung_universal7420-common" remote="github" revision="lineage-20" />
-    <project path="device/samsung/zerofltexx" name="Exynos7420/android_device_samsung_zerofltexx" remote="github" revision="lineage-20" />
+    <!-- zeroflte: no Exynos7420 fork exists yet; pulled from upstream. After forking to Exynos7420, change name to Exynos7420/android_device_samsung_zeroflte -->
+    <project path="device/samsung/zeroflte" name="samsungexynos7420/android_device_samsung_zeroflte" remote="github" revision="lineage-20.0-unify" />
     <project path="device/samsung_slsi/sepolicy" name="LineageOS/android_device_samsung_slsi_sepolicy" remote="github" revision="lineage-20" />
 
     <!-- Kernel -->
