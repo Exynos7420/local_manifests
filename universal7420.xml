@@ -4,7 +4,7 @@
     <!-- Exynos7420 org remote (LineageOS default remote "github" is reused) -->
 
     <!-- Replace LineageOS hardware/samsung with the Exynos7420 fork -->
-    <remove-project name="LineageOS/android_hardware_samsung" />
+    <remove-project name="LineageOS/android_hardware_samsung" optional="true" />
 
     <!-- Device Trees -->
     <project path="device/samsung/universal7420-common" name="Exynos7420/android_device_samsung_universal7420-common" remote="github" revision="lineage-20" />
