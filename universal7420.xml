@@ -1,22 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <manifest>
+    <!-- Exynos7420 org remote (LineageOS default remote "github" is reused) -->
 
-    <!--Device Trees-->
+    <!-- Replace LineageOS hardware/samsung with the Exynos7420 fork -->
+    <remove-project name="LineageOS/android_hardware_samsung" />
+
+    <!-- Device Trees -->
     <project path="device/samsung/universal7420-common" name="Exynos7420/android_device_samsung_universal7420-common" remote="github" revision="lineage-20" />
     <project path="device/samsung/zerofltexx" name="Exynos7420/android_device_samsung_zerofltexx" remote="github" revision="lineage-20" />
+    <project path="device/samsung_slsi/sepolicy" name="LineageOS/android_device_samsung_slsi_sepolicy" remote="github" revision="lineage-20" />
 
-    <!--Kernel-->
+    <!-- Kernel -->
     <project path="kernel/samsung/universal7420" name="Exynos7420/android_kernel_samsung_universal7420" remote="github" revision="lineage-20" />
 
-    <!-- Vendor folders -->
+    <!-- Vendor -->
     <project path="vendor/samsung" name="Exynos7420/proprietary_vendor_samsung" remote="github" revision="lineage-20" />
-	
+
     <!-- Hardware -->
     <project path="hardware/samsung" name="Exynos7420/android_hardware_samsung" remote="github" revision="lineage-20" />
-    <project path="hardware/samsung_slsi/exynos" name="Exynos7420/android_hardware_samsung_slsi_exynos" remote="github" revision="lineage-20" />
-    <project path="hardware/samsung_slsi/exynos5" name="LineageOS/android_hardware_samsung_slsi_exynos5" remote="github" revision="lineage-19.1" />
-    <project path="hardware/samsung_slsi/openmax" name="LineageOS/android_hardware_samsung_slsi_openmax" remote="github" revision="lineage-19.1" />
-    <project path="hardware/samsung_slsi/exynos7420" name="Exynos7420/android_hardware_samsung_slsi_exynos7420" remote="github" revision="lineage-20" />
-	
+
+    <!-- Linaro BSP (android_hardware_samsung_slsi-linaro_codec2 intentionally excluded) -->
+    <project path="hardware/samsung_slsi-linaro/exynos" name="Exynos7420/android_hardware_samsung_slsi-linaro_exynos" remote="github" revision="lineage-20.0-unify" />
+    <project path="hardware/samsung_slsi-linaro/exynos5" name="Exynos7420/android_hardware_samsung_slsi-linaro_exynos5" remote="github" revision="lineage-20.0-unify" />
+    <project path="hardware/samsung_slsi-linaro/openmax" name="Exynos7420/android_hardware_samsung_slsi-linaro_openmax" remote="github" revision="lineage-20" />
+    <project path="hardware/samsung_slsi-linaro/graphics" name="Exynos7420/android_hardware_samsung_slsi-linaro_graphics" remote="github" revision="lineage-20.0-unify" />
+    <project path="hardware/samsung_slsi-linaro/config" name="Exynos7420/android_hardware_samsung_slsi-linaro_config" remote="github" revision="lineage-20.0-unify" />
+    <project path="hardware/samsung_slsi-linaro/interfaces" name="Exynos7420/android_hardware_samsung_slsi-linaro_interfaces" remote="github" revision="lineage-20.0-unify" />
 </manifest>
